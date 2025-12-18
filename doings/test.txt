@@ -1,0 +1,45 @@
+Preprocessing
+Edit
+What can preprocessing do?
+Decrease training time and increase performance by applying image transformations to all images in this dataset.
+
+Auto-Orient
+Edit
+Resize
+Stretch to 640x640
+
+Edit
+Auto-Adjust Contrast
+Using Adaptive Equalization
+
+Edit
+ Add Preprocessing Step
+
+
+
+  Download
+Jupyter
+Terminal
+Raw URL
+Paste this snippet into a notebook from our model library to download and unzip your dataset:
+
+!pip install roboflow
+
+from roboflow import Roboflow
+rf = Roboflow(api_key="3iPRAjlqBFfuazyPpEFl")
+project = rf.workspace("student-ba1bo").project("paper-bags-ejsli")
+version = project.version(1)
+dataset = version.download("yolov8")
+                
+!pip install roboflow
+
+from roboflow import Roboflow
+rf = Roboflow(api_key="████████████████████")
+project = rf.workspace("student-ba1bo").project("paper-bags-ejsli")
+version = project.version(1)
+dataset = version.download("yolov8")
+                
+Warning: Do not share this snippet beyond your team, it contains a private key that is tied to your Roboflow account. Acceptable use policy applies.
+Copy Snippet and Open Notebook
+
+http://localhost:8888/tree?token=b0d9eba701abcdae7b567864895c17bfffc11a64ffa3a5e9

@@ -1,0 +1,12 @@
+names:
+- Paper Bag
+nc: 1
+roboflow:
+  license: CC BY 4.0
+  project: paper-bags-ejsli
+  url: https://universe.roboflow.com/student-ba1bo/paper-bags-ejsli/dataset/1
+  version: 1
+  workspace: student-ba1bo
+test: ../test/images
+train: ../train/images
+val: ../valid/images
